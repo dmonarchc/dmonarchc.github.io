@@ -3,9 +3,9 @@ layout: default
 title: Home
 ---
 
-# Daniel Cisternas
+<h2>Software Engineer</h2>
 
-**Software Engineer · Scientific Computing · Machine Learning**
+<p><strong>Scientific Computing · Machine Learning</strong></p>
 
 Software engineer with approximately 10 years of professional experience in software development, cloud engineering, distributed systems and data processing.
 
@@ -35,6 +35,6 @@ My current research focuses on short time series clustering using discrete Sobol
 
 ## Academic and Professional Profiles
 
-[GitHub](https://github.com/dmonarchc) |
-[Google Scholar](https://scholar.google.com/citations?user=fGuxjgwAAAAJ) |
+[GitHub](https://github.com/dmonarchc) ·
+[Google Scholar](https://scholar.google.com/citations?user=fGuxjgwAAAAJ) ·
 [Zenodo](https://zenodo.org/records/25217803)
