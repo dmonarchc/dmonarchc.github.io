@@ -4,11 +4,11 @@ title: Home
 permalink: /
 ---
 
-<h2>Software Engineer</h2>
+## Software Engineer
 
-<p><strong>Scientific Computing · Machine Learning</strong></p>
+**Scientific Computing · Machine Learning**
 
-Software engineer with approximately 10 years of professional experience in software development, cloud engineering, distributed systems and data processing.
+Software engineer with approximately 10 years of professional experience in software development, cloud engineering, distributed systems and data engineering.
 
 Currently pursuing a degree in Computer Engineering at Universidad Mayor, Chile, and contributing to scientific research in time series analysis and machine learning.
 
@@ -20,21 +20,20 @@ Currently pursuing a degree in Computer Engineering at Universidad Mayor, Chile,
 - Computational Mathematics
 - Distributed Systems and Edge AI
 
-## Research
+## Current Research
 
-My current research focuses on short time series clustering using discrete Sobolev distances and trend compatibility.
+### Clustering Short Time Series through Discrete Sobolev Distances and Trend Compatibility
 
-- [Research Repository](https://github.com/dmonarchc/stsc-ogtt)
-- [Research Software on Zenodo](https://zenodo.org/records/25217803)
-- [Google Scholar](https://scholar.google.com/citations?user=fGuxjgwAAAAJ)
+Research on mathematical and computational methods for short time series clustering, with applications to clinical glucose and insulin data.
 
-## Explore
+**2026 · Preprint submitted for peer review**
 
-- [About Me](/about/)
-- [GitHub Projects](https://github.com/dmonarchc)
-
-## Academic and Professional Profiles
-
-[GitHub](https://github.com/dmonarchc) ·
-[Google Scholar](https://scholar.google.com/citations?user=fGuxjgwAAAAJ) ·
+[Preprint](https://arxiv.org/abs/2611.33623) ·
+[Source Code](https://github.com/dmonarchc/stsc-ogtt) ·
 [Zenodo](https://zenodo.org/records/25217803)
+
+## Current Activities
+
+- Scientific software development and reproducible research.
+- Mathematical foundations of machine learning.
+- Independent exploration of computer systems and embedded intelligence.
