@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body>
+  <div class="wrapper">
+    <header>
+      <h1><a href="/">{{ site.title }}</a></h1>
+
+      {% if site.logo %}
+        <img src="{{ site.logo | relative_url }}"
+             alt="Daniel Cisternas"
+             style="width: 180px; border-radius: 6px;">
+      {% endif %}
+
+      <p>{{ site.description }}</p>
+
+      <hr>
+
+      {% include navigation.html %}
+
+      <hr>
+
+      <p>
+        <a href="https://github.com/dmonarchc">GitHub</a><br>
+        <a href="https://scholar.google.com/citations?user=fGuxjgwAAAAJ">Google Scholar</a><br>
+        <a href="https://zenodo.org/records/25217803">Zenodo</a>
+      </p>
+    </header>
+
+    <section>
+      {{ content }}
+    </section>
+
+    <footer>
+      <small>© {{ site.time | date: "%Y" }} Daniel Cisternas</small>
+    </footer>
+  </div>
+</body>
+</html>
