@@ -4,26 +4,60 @@
 @import "{{ site.theme }}";
 
 body {
-    background-color: #F5F5F0;
-    color: #33383D;
+    background-color: #22272E;
+    color: #CDD5DF;
 }
 
-h1, h2, h3, h4 {
-    color: #20262E;
+h1, h2, h3, h4, h5, h6 {
+    color: #E6EDF3;
+}
+
+strong, b {
+    color: #E6EDF3;
 }
 
 a {
-    color: #245A81;
+    color: #82B4E8;
 }
 
-a:hover {
-    color: #183C56;
+a:hover, a:focus {
+    color: #B6D5F5;
 }
 
 hr {
-    background-color: #D5D8DC;
+    background-color: #444C56;
+    border: 0;
+    height: 1px;
 }
 
 header img {
     border-radius: 6px;
+    border: 1px solid #444C56;
+}
+
+footer, small {
+    color: #A5AFBC;
+}
+
+th, td {
+    border-bottom: 1px solid #444C56;
+}
+
+pre, code {
+    background-color: #2D333B;
+    color: #CDD5DF;
+}
+
+pre {
+    border: 1px solid #444C56;
+}
+
+blockquote {
+    border-left-color: #444C56;
+    color: #A5AFBC;
+}
+
+::selection {
+    background-color: #3D5975;
+    color: #E6EDF3;
 }
