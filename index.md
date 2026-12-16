@@ -5,7 +5,7 @@ title: Home
 
 # Daniel Cisternas
 
-**Software Engineer | Scientific Computing | Machine Learning**
+**Software Engineer · Scientific Computing · Machine Learning**
 
 Software engineer with approximately 10 years of professional experience in software development, cloud engineering, distributed systems and data processing.
 
