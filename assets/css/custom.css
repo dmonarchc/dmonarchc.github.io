@@ -1,1 +1,54 @@
+html, body {
+    background-color: #22272E;
+    color: #CDD5DF;
+}
 
+h1, h2, h3, h4, h5, h6, strong, b {
+    color: #E6EDF3;
+}
+
+a {
+    color: #82B4E8;
+}
+
+a:hover, a:focus {
+    color: #B6D5F5;
+}
+
+hr {
+    background-color: #444C56;
+    border: 0;
+    height: 1px;
+}
+
+header img {
+    border-radius: 6px;
+    border: 1px solid #444C56;
+}
+
+header nav {
+    margin: 12px 0;
+}
+
+header nav p {
+    margin: 0 0 6px 0;
+    line-height: 1.5;
+}
+
+header nav a {
+    display: block;
+    font-weight: 500;
+}
+
+footer, small {
+    color: #A5AFBC;
+}
+
+th, td {
+    border-bottom: 1px solid #444C56;
+}
+
+pre, code {
+    background-color: #2D333B;
+    color: #CDD5DF;
+}
