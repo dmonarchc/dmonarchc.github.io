@@ -1,0 +1,29 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+body {
+    background-color: #F5F5F0;
+    color: #33383D;
+}
+
+h1, h2, h3, h4 {
+    color: #20262E;
+}
+
+a {
+    color: #245A81;
+}
+
+a:hover {
+    color: #183C56;
+}
+
+hr {
+    background-color: #D5D8DC;
+}
+
+header img {
+    border-radius: 6px;
+}
