@@ -31,7 +31,6 @@ My current research focuses on short time series clustering using discrete Sobol
 
 - [About Me](/about/)
 - [GitHub Projects](https://github.com/dmonarchc)
-- [Hyunam Archive](/archive/)
 
 ## Academic and Professional Profiles
 
