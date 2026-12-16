@@ -1,47 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} | {{ site.title }}</title>
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{{ page.title }} | {{ site.title }}</title>
+
+    <!-- SEO Metadata -->
+    <meta name="description" content="Daniel Cisternas — Software Engineer and research contributor in Scientific Computing, Machine Learning and Time Series Analysis.">
+    <meta name="author" content="Daniel Cisternas">
+
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="{{ page.title }} | Daniel Cisternas">
+    <meta property="og:description" content="{{ site.description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="https://dmonarchc.github.io/profile.png">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+
 </head>
 
 <body>
-  <div class="wrapper">
-    <header>
-      <h1><a href="/">{{ site.title }}</a></h1>
 
-      {% if site.logo %}
-        <img src="{{ site.logo | relative_url }}"
-             alt="Daniel Cisternas"
-             style="width: 180px; border-radius: 6px;">
-      {% endif %}
+    <div class="wrapper">
 
-      <p>{{ site.description }}</p>
+        <!-- Sidebar -->
+        <header>
 
-      <hr>
+            <h1>
+                <a href="/">{{ site.title }}</a>
+            </h1>
 
-      {% include navigation.html %}
+            {% if site.logo %}
+                <img
+                    src="{{ site.logo | relative_url }}"
+                    alt="Daniel Cisternas"
+                    style="width: 180px; border-radius: 6px;"
+                >
+            {% endif %}
 
-      <hr>
+            <p>{{ site.description }}</p>
 
-    <p>
-      <a href="https://www.linkedin.com/in/daniel-esteban-cisternas-del-rio-90610b201/" target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
-      <a href="https://github.com/dmonarchc" target="_blank" rel="noopener noreferrer">GitHub</a><br>
-      <a href="https://scholar.google.com/citations?user=fGuxjgwAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a><br>
-      <a href="https://orcid.org/0009-0001-8445-6456" target="_blank" rel="noopener noreferrer">ORCID</a><br>
-      <a href="https://zenodo.org/records/25217803" target="_blank" rel="noopener noreferrer">Zenodo</a>
-    </p>
-    </header>
+            <hr>
 
-    <section>
-      {{ content }}
-    </section>
+            <!-- Main Navigation -->
+            {% include navigation.html %}
 
-    <footer>
-      <small>© {{ site.time | date: "%Y" }} Daniel Cisternas</small>
-    </footer>
-  </div>
+            <hr>
+
+            <!-- Professional and Academic Profiles -->
+            <p>
+                <a href="https://www.linkedin.com/in/daniel-esteban-cisternas-del-rio-90610b201/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
+
+                <a href="https://github.com/dmonarchc"
+                   target="_blank" rel="noopener noreferrer">GitHub</a><br>
+
+                <a href="https://scholar.google.com/citations?user=fGuxjgwAAAAJ"
+                   target="_blank" rel="noopener noreferrer">Google Scholar</a><br>
+
+                <a href="https://orcid.org/0009-0001-8445-6456"
+                   target="_blank" rel="noopener noreferrer">ORCID</a><br>
+
+                <a href="https://zenodo.org/records/25217803"
+                   target="_blank" rel="noopener noreferrer">Zenodo</a>
+            </p>
+
+        </header>
+
+        <!-- Main Content -->
+        <section>
+            {{ content }}
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <small>
+                &copy; {{ site.time | date: "%Y" }} Daniel Cisternas
+            </small>
+        </footer>
+
+    </div>
+
 </body>
+
 </html>
