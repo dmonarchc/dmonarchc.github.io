@@ -1,26 +1,29 @@
 ---
 layout: research-note
-title: Exploratory clustering of environmental time series
+title: Comparing short temperature records
 date: 2026-12-18
 permalink: /experiments/log/environmental-time-series-exploration/
 research_log: true
 log_anchor: short-time-series
-summary: The existing short time series clustering workflow was exercised on independently collected environmental measurements. Exploratory runs showed variation in grouping behavior across configurations.
-description: A dated exploratory record of applying an existing short time series workflow to environmental measurements.
-figure: /assets/images/research/environmental-trend-categories.webp
-figure_alt: Three schematic curves representing increasing, decreasing, and changing-direction
-  temperature trend categories.
-figure_caption: Qualitative schematics of trend categories identified in the monitored temperature sequences. The illustrated curves are not measured trajectories; no scales, timestamps, frequencies or relative amplitudes are displayed.
+area: short-time-series
+area_name: Short Time Series Analysis
+stage: Exploratory analysis
+summary: I use outdoor temperature records to explore what it means for two short curves to have a similar shape.
+description: I use outdoor temperature records to explore what it means for two short curves to have a similar shape.
+question: If two temperature records start at different levels, can they still describe a similar change over time?
+illustration: /assets/images/series.webp
+illustration_alt: Stylized lines tracing different paths across a blue background.
+illustration_caption: An illustration of curve shapes
+input_a: Temperature record A
+input_b: Temperature record B
+measure: How similar are the changes in direction?
+caption: The two records stand for any pair of short sequences. The diagram illustrates the comparison question.
 ---
 
-## Experimental activity
+## Why shape matters
 
-Environmental measurements collected with an external monitoring station were organized into short time series. The existing scientific software was exercised on these sequences in a series of exploratory computational runs.
+A temperature reading tells me how warm it was at one moment. A short sequence lets me ask a different question. Did the temperature keep moving in one direction, or did it turn back? With only a few readings, each observation contributes to how I describe the curve.
 
-## Observations
+## What I’m comparing
 
-- The workflow could be exercised on environmental observations outside its original biomedical application.
-- Changes in the experimental configuration were accompanied by changes in grouping behavior and assignment coverage.
-- The exploratory runs provided a basis for documenting the behavior of the software in a different data setting.
-
-The work remains exploratory. No comparative performance or scientific claims are made here.
+I use short records from an outdoor station to explore this question with the Python library `stsclust`. I’m interested in how the groups of records reflect similarities in the direction of change. This gives me a way to study curve comparison outside the clinical setting of our [preprint](/research/).

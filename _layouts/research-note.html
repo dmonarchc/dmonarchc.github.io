@@ -1,15 +1,19 @@
 ---
 layout: default
 ---
-<p class="eyebrow">Experimental research · Research log</p>
-<h1>{{ page.title | escape }}</h1>
-<p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d %B %Y" }}</time></p>
-
-{{ content }}
-
-{% if page.figure %}
-{% include research-figure.html entry=page %}
-{% endif %}
-
-<p class="research-note">This entry records exploratory activity and descriptive observations. It does not report unpublished quantitative results or scientific conclusions.</p>
-<p><a href="{{ '/experiments/#log-heading' | relative_url }}">← Back to the research log</a></p>
+<article class="reading">
+  <a class="return" href="/experiments/{{ page.area }}/">← {{ page.area_name | escape }}</a>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="byline">
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d %B %Y" }}</time>
+    <span>Stage at the time of writing · {{ page.stage | escape }}</span>
+  </div>
+  <p class="standfirst">{{ page.question | escape }}</p>
+  <figure class="setup">
+    <img src="{{ page.illustration | relative_url }}" alt="{{ page.illustration_alt | escape }}" width="800" height="450">
+    <figcaption class="visual-note">{{ page.illustration_caption | escape }} · AI-generated illustration</figcaption>
+  </figure>
+  {{ content }}
+  {% include research-figure.html %}
+  <p class="back"><a href="/experiments/{{ page.area }}/">← Back to {{ page.area_name | escape }}</a></p>
+</article>

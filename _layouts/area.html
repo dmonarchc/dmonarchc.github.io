@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<div class="lead area-intro">
+  <a class="return" href="/experiments/">← All experiments</a>
+  <h1>{{ page.title | escape }}</h1>
+  <p>{{ page.description | escape }}</p>
+</div>
+<div class="archive">
+  {% assign previous_year = '' %}
+  {% for post in site.posts %}
+    {% if post.research_log == true and post.area == page.area %}
+      {% assign year = post.date | date: '%Y' %}
+      {% if year != previous_year %}
+        {% if previous_year != '' %}</details>{% endif %}
+        <details class="year"{% if previous_year == '' %} open{% endif %}>
+        <summary>{{ year }}</summary>
+        {% assign previous_year = year %}
+      {% endif %}
+      <article class="entry" id="{{ post.log_anchor | default: post.slug | escape }}">
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%d %b %Y" }}</time>
+        <div>
+          <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+          <p>{{ post.summary | escape }}</p>
+        </div>
+      </article>
+    {% endif %}
+  {% endfor %}
+  {% if previous_year != '' %}</details>{% else %}<p>No entries yet.</p>{% endif %}
+</div>

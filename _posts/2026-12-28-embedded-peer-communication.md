@@ -1,22 +1,29 @@
 ---
 layout: research-note
-title: Establishing an embedded peer network
+title: Checking communication between embedded devices
 date: 2026-12-28
 permalink: /experiments/log/embedded-peer-communication/
 research_log: true
 log_anchor: embedded-peer-communication
-summary: ESP32-S3 agents were brought online and peer communication was checked. The devices reported their operational state independently and exchanged messages within the experimental network.
-description: A dated record of embedded agent connectivity and operational observation.
+area: embedded-intelligence
+area_name: Distributed Embedded Intelligence
+stage: Network setup
+summary: I examine what each device can report about sending a message and receiving one from a peer.
+description: I examine what each device can report about sending a message and receiving one from a peer.
+question: How can I check that a message sent by one device reaches another?
+illustration: /assets/images/hive.webp
+illustration_alt: Three development boards arranged in a triangle with dotted links between them.
+illustration_caption: A network of ESP32-S3 boards
+input_a: Sender’s record
+input_b: Receiver’s record
+measure: Can the exchange be traced at both ends?
+caption: The diagram shows the two perspectives used to check communication. It does not depict a recorded exchange.
 ---
 
-## Experimental activity
+## Why both devices matter
 
-A small experimental network of ESP32-S3 devices was configured and brought into operation. The work focused on connectivity, peer discovery, message exchange and the ability to inspect each device's operational state.
+Each board has its own view of an exchange. The sender can report that it tried to send a message. The receiving board can report whether it registered one. A check of the sender alone leaves the second part of the exchange open.
 
-## Observations
+## What I’m checking
 
-- The agents established peer connectivity and exchanged messages.
-- Independent status reporting made it possible to inspect the operation of individual devices.
-- The network could be observed as a collection of distinct embedded agents rather than a single centralized process.
-
-This entry documents the operational setup, without describing unpublished learning mechanisms or internal communication protocols.
+I inspect the communication records on the boards separately. For a given direction of communication, I look for evidence of reception on the other device. I also consider the reverse direction because each board can act as a sender or a receiver.

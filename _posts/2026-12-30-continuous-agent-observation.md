@@ -1,26 +1,29 @@
 ---
 layout: research-note
-title: Observing embedded agents during extended operation
+title: Following message activity over time
 date: 2026-12-30
 permalink: /experiments/log/continuous-agent-observation/
 research_log: true
 log_anchor: embedded-intelligence
-summary: Continuous observation of the embedded agents recorded ongoing message exchanges and changes in local learning activity. Differences in activity and vocabulary development were monitored across devices.
-description: A dated observational record of distributed embedded agent activity.
-figure: /assets/images/research/embedded-communication-categories.webp
-figure_alt: Two schematic signals representing repeated message reception and variation in communication
-  activity.
-figure_caption: Qualitative schematics of operational message-reception activity identified in the embedded-agent logs. The illustrated signals are not measured sequences; no timings, counts, rates or relative magnitudes are displayed.
+area: embedded-intelligence
+area_name: Distributed Embedded Intelligence
+stage: Extended observation
+summary: I track message reception during longer sessions to describe when individual agents are active.
+description: I track message reception during longer sessions to describe when individual agents are active.
+question: Once the boards can communicate, how does their activity vary over the course of a session?
+illustration: /assets/images/agent-session.webp
+illustration_alt: Close view of a microcontroller on a workbench with a second board in the background.
+illustration_caption: An embedded device during a monitoring session
+input_a: When messages arrive
+input_b: Which agent receives them
+measure: How is activity distributed over time?
+caption: The diagram identifies the two parts of a reception record relevant to this question. It contains no event sequence.
 ---
 
-## Experimental activity
+## Why a session matters
 
-The experimental agent network was observed during extended operation. Diagnostic records were collected to follow communication and local learning activity over time.
+A single exchange can help me check connectivity. A longer session raises a different question. Two devices could receive the same total number of messages while receiving them at very different times.
 
-## Observations
+## What I’m measuring
 
-- Message exchanges continued during the observed period.
-- Changes in agent vocabulary and local activity were recorded.
-- Activity varied across individual devices, providing observations for further controlled experimentation.
-
-These records describe observed behavior only. They do not establish language emergence, general intelligence, improved learning performance or the effectiveness of any unpublished method.
+I follow message reception on each agent across successive observation periods. I’m interested in how activity is distributed over the session and how that timing compares across devices. Message activity alone cannot tell me what an agent has learned.

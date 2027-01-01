@@ -2,65 +2,32 @@
 layout: default
 title: Research
 permalink: /research/
-description: Publications, preprints and reproducible scientific software by Daniel Cisternas, including short time series clustering and clinical time series research.
+description: Research by Daniel Cisternas on short time series clustering, with links to the preprint, code and archived research software.
 ---
+<div class="lead">
+  <h1>Research</h1>
+  <p>How can we compare the shapes of two curves when each contains only a few measurements? I work on this question through time series clustering and reproducible scientific software.</p>
+</div>
 
-# Research
+<section id="publications-and-preprints">
+  <h2>Preprints</h2>
+  {% include preprint.html %}
+  <details><summary>BibTeX citation</summary><pre><code>@misc{kettlitz2026waveform,
+  title = {Using waveform types, discrete Sobolev distances, and trend compatibility to cluster short time series of clinical data},
+  author = {Kettlitz, Robyn J. N. and Cisternas, Daniel and Olivera-Nappa, Alvaro and Medina-Ortiz, David and Contreras, Seba},
+  year = {2026},
+  eprint = {2611.33623},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2611.33623}
+}</code></pre></details>
+</section>
 
-My research interests lie at the intersection of machine learning,
-scientific computing and computational mathematics, with an emphasis
-on reproducible research and scientific software.
+<section class="split" id="scientific-software">
+  <h2>Research software</h2>
+  <div><h3><a href="/software/#stsclust">stsclust</a></h3><p>The Python library implements short time series clustering. The study repository contains the code for the clinical application, and Zenodo preserves a versioned archive.</p><div class="links"><a href="https://github.com/dmonarchc/stsc-ogtt">Study repository</a><a href="https://zenodo.org/records/25217803">Software archive</a></div></div>
+</section>
 
-## Publications and Preprints
-
-### Clustering Short Time Series through Discrete Sobolev Distances and Trend Compatibility
-
-**2026 · Preprint**
-
-Co-authored research on mathematical and computational methods
-for clustering short time series using discrete Sobolev distances
-and trend compatibility.
-
-The methodology is evaluated using clinical glucose and insulin
-time series from oral glucose tolerance tests (OGTT).
-
-**Status:** Submitted to Physical Review E for peer review.
-
-- [arXiv Preprint](https://arxiv.org/abs/2611.33623)
-- [Source Code and Reproducibility](https://github.com/dmonarchc/stsc-ogtt)
-- [Zenodo Software Archive](https://zenodo.org/records/25217803)
-
-## Scientific Software
-
-### stsclust
-
-An open-source Python library for short time series clustering,
-supporting computational experimentation and reproducible research.
-
-- Language: Python
-- License: MIT
-- [GitHub Repository](https://github.com/dmonarchc/stsc-ogtt)
-
-Independent package distribution is planned.
-
-## Experimental Research
-
-Explore ongoing independent work in environmental monitoring, short time series analysis and distributed embedded intelligence.
-
-[Experimental research and research log](/experiments/)
-
-## Research Interests
-
-- Machine Learning
-- Scientific Computing
-- Time Series Analysis
-- Computational Mathematics
-- Clustering Methods
-- Reproducible Research
-
-## Academic Profiles
-
-- [Google Scholar](https://scholar.google.com/citations?user=fGuxjgwAAAAJ)
-- [GitHub](https://github.com/dmonarchc)
-
-[Back to Home](/)
+<section class="split" id="research-interests">
+  <h2>Current interests</h2>
+  <div><p>I am exploring how clustering methods behave on environmental records and how embedded agents communicate under resource constraints.</p><a href="/experiments/">Browse experimental notes →</a></div>
+</section>
