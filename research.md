@@ -2,6 +2,7 @@
 layout: default
 title: Research
 permalink: /research/
+description: Publications, preprints and reproducible scientific software by Daniel Cisternas, including short time series clustering and clinical time series research.
 ---
 
 # Research
@@ -41,6 +42,12 @@ supporting computational experimentation and reproducible research.
 - [GitHub Repository](https://github.com/dmonarchc/stsc-ogtt)
 
 Independent package distribution is planned.
+
+## Experimental Research
+
+Explore ongoing independent work in environmental monitoring, short time series analysis and distributed embedded intelligence.
+
+[Experimental research and research log](/experiments/)
 
 ## Research Interests
 

@@ -2,6 +2,7 @@
 layout: default
 title: Software
 permalink: /software/
+description: Selected open-source and educational software projects by Daniel Cisternas in scientific computing, database engines, browsers and operating systems.
 ---
 
 # Software

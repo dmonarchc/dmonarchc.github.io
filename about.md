@@ -2,6 +2,7 @@
 layout: default
 title: About
 permalink: /about/
+description: About Daniel Cisternas, Chilean software engineer and research contributor in scientific computing, machine learning and distributed systems.
 ---
 
 # About Me

@@ -1,93 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>{{ page.title }} | {{ site.title }}</title>
-
-    <!-- SEO Metadata -->
-    <meta name="description" content="Daniel Cisternas — Software Engineer and research contributor in Scientific Computing, Machine Learning and Time Series Analysis.">
-    <meta name="author" content="Daniel Cisternas">
-
-    <link rel="canonical" href="{{ page.url | absolute_url }}">
-
-    <!-- Open Graph Metadata -->
-    <meta property="og:title" content="{{ page.title }} | Daniel Cisternas">
-    <meta property="og:description" content="{{ site.description }}">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="{{ page.url | absolute_url }}">
-    <meta property="og:image" content="https://dmonarchc.github.io/profile.png">
-
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111922">
+  <title>{% if page.url == '/' %}{{ site.title }} | Software Engineering &amp; Research{% else %}{{ page.title | escape }} | {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="author" content="{{ site.title | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | escape }} | {{ site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/profile.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 </head>
-
 <body>
-
-    <div class="wrapper">
-
-        <!-- Sidebar -->
-        <header>
-
-            <h1>
-                <a href="/">{{ site.title }}</a>
-            </h1>
-
-            {% if site.logo %}
-                <img
-                    src="{{ site.logo | relative_url }}"
-                    alt="Daniel Cisternas"
-                    style="width: 180px; border-radius: 6px;"
-                >
-            {% endif %}
-
-            <p>{{ site.description }}</p>
-
-            <hr>
-
-            <!-- Main Navigation -->
-            {% include navigation.html %}
-
-            <hr>
-
-            <!-- Professional and Academic Profiles -->
-            <p>
-                <a href="https://www.linkedin.com/in/daniel-esteban-cisternas-del-rio-90610b201/"
-                   target="_blank" rel="noopener noreferrer">LinkedIn</a><br>
-
-                <a href="https://github.com/dmonarchc"
-                   target="_blank" rel="noopener noreferrer">GitHub</a><br>
-
-                <a href="https://scholar.google.com/citations?user=fGuxjgwAAAAJ"
-                   target="_blank" rel="noopener noreferrer">Google Scholar</a><br>
-
-                <a href="https://orcid.org/0009-0001-8445-6456"
-                   target="_blank" rel="noopener noreferrer">ORCID</a><br>
-
-                <a href="https://zenodo.org/records/25217803"
-                   target="_blank" rel="noopener noreferrer">Zenodo</a>
-            </p>
-
-        </header>
-
-        <!-- Main Content -->
-        <section>
-            {{ content }}
-        </section>
-
-        <!-- Footer -->
-        <footer>
-            <small>
-                &copy; {{ site.time | date: "%Y" }} Daniel Cisternas
-            </small>
-        </footer>
-
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Daniel Cisternas — Home">Daniel <span>Cisternas</span></a>
+      {% include navigation.html %}
     </div>
-
+  </header>
+  <main id="main-content" class="shell main-content{% unless page.url == '/' or page.url == '/experiments/' %} prose-page{% endunless %}">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><strong>Daniel Cisternas</strong><p>Software engineering · Scientific computing</p></div>
+      {% include profiles.html %}
+      <p class="copyright">© {{ site.time | date: "%Y" }} Daniel Cisternas</p>
+    </div>
+  </footer>
 </body>
-
 </html>
