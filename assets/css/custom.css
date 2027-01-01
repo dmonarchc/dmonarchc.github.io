@@ -125,3 +125,6 @@ td,th{border-bottom:1px solid var(--line);padding:.7rem;text-align:left}
   .footer-inner .profile-links{margin:.5rem 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.brand {
+    color: var(--accent);
+}
