@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<p class="eyebrow">Experimental research · Research log</p>
+<h1>{{ page.title | escape }}</h1>
+<p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%d %B %Y" }}</time></p>
+
+{{ content }}
+
+<p class="research-note">This entry records exploratory activity and descriptive observations. It does not report unpublished quantitative results or scientific conclusions.</p>
+<p><a href="{{ '/experiments/#log-heading' | relative_url }}">← Back to the research log</a></p>
