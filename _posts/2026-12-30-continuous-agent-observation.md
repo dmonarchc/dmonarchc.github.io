@@ -7,6 +7,10 @@ research_log: true
 log_anchor: embedded-intelligence
 summary: Continuous observation of the embedded agents recorded ongoing message exchanges and changes in local learning activity. Differences in activity and vocabulary development were monitored across devices.
 description: A dated observational record of distributed embedded agent activity.
+figure: /assets/images/research/embedded-communication-categories.webp
+figure_alt: Two schematic signals representing repeated message reception and variation in communication
+  activity.
+figure_caption: Qualitative schematics of operational message-reception activity identified in the embedded-agent logs. The illustrated signals are not measured sequences; no timings, counts, rates or relative magnitudes are displayed.
 ---
 
 ## Experimental activity

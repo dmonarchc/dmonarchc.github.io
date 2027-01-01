@@ -7,5 +7,9 @@ layout: default
 
 {{ content }}
 
+{% if page.figure %}
+{% include research-figure.html entry=page %}
+{% endif %}
+
 <p class="research-note">This entry records exploratory activity and descriptive observations. It does not report unpublished quantitative results or scientific conclusions.</p>
 <p><a href="{{ '/experiments/#log-heading' | relative_url }}">← Back to the research log</a></p>

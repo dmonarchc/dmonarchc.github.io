@@ -7,6 +7,10 @@ research_log: true
 log_anchor: short-time-series
 summary: The existing short time series clustering workflow was exercised on independently collected environmental measurements. Exploratory runs showed variation in grouping behavior across configurations.
 description: A dated exploratory record of applying an existing short time series workflow to environmental measurements.
+figure: /assets/images/research/environmental-trend-categories.webp
+figure_alt: Three schematic curves representing increasing, decreasing, and changing-direction
+  temperature trend categories.
+figure_caption: Qualitative schematics of trend categories identified in the monitored temperature sequences. The illustrated curves are not measured trajectories; no scales, timestamps, frequencies or relative amplitudes are displayed.
 ---
 
 ## Experimental activity

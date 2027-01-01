@@ -24,6 +24,9 @@ description: Ongoing exploratory research in short time series, environmental mo
     <div>
       <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
       <p>{{ post.summary | escape }}</p>
+      {% if post.figure %}
+      {% include research-figure.html entry=post %}
+      {% endif %}
     </div>
   </article>
   {% endif %}
