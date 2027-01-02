@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" width="640" height="620" font-family="Arial,sans-serif" text-anchor="middle" fill="#16384a">
+<title>ESP32 station connections</title>
+<desc>Both stations connect three sensors and an OLED to an ESP32. The indoor unit buffers records in RAM. Only the outdoor unit has a soil probe and microSD card.</desc>
+<defs>
+<pattern id="pins" width="10" height="11" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="3.5" fill="#e6bf75"/><circle cx="5" cy="5" r="1.6"/></pattern>
+<pattern id="vent" width="9" height="8" patternUnits="userSpaceOnUse"><rect width="6" height="5" rx="1" fill="#154e74"/></pattern>
+<g id="pcb"><rect x="-37" y="-26" width="74" height="52" rx="6" fill="#225e85"/><rect x="-20" y="11" width="40" height="11" fill="url(#pins)"/><circle cx="-28" cy="-17" r="4" fill="#bedbe3"/><circle cx="28" cy="-17" r="4" fill="#bedbe3"/></g>
+</defs>
+<rect width="640" height="620" fill="#f2f6f5"/>
+<path fill="#f7eee0" d="M0 437H640V620H0Z"/>
+<g font-size="20" font-weight="700" letter-spacing="2"><text x="320" y="36" fill="#05695f">BOTH STATIONS</text><text x="320" y="473" fill="#874917">OUTDOOR ONLY</text></g>
+<g stroke="#148679" stroke-width="3" fill="none"><path d="M110 125V219H244M320 125V175M530 125V219H396M244 303H157M396 303H480"/><path d="M265 371V401H109V503M375 371V401H531V503" stroke="#ae6226" stroke-dasharray="9 5"/></g>
+<rect x="22" y="130" width="596" height="34" fill="#f2f6f5"/>
+<g transform="translate(110 89)"><path d="M-18 22V36M-6 22V36M6 22V36M18 22V36" stroke="#b78943" stroke-width="5"/><rect x="-27" y="-33" width="54" height="60" rx="4" fill="#3799d0"/><rect x="-22" y="-27" width="45" height="48" fill="url(#vent)"/></g>
+<g transform="translate(320 92)"><use href="#pcb"/><rect x="-13" y="-18" width="26" height="24" rx="3" fill="#afbdc0"/><circle cx="-5" cy="-11" r="3"/><path d="M20 -7v14M-21 -7v14" stroke="#e3ca9a" stroke-width="6"/></g>
+<g transform="translate(530 92)"><use href="#pcb"/><rect x="-14" y="-19" width="28" height="27" rx="3" fill="#152b3c"/><rect x="-9" y="-14" width="18" height="17" fill="#d5e8c8"/><circle cy="-6" r="5" fill="#77a9a1"/></g>
+<g font-size="24" font-weight="600"><text x="110" y="156">DHT11</text><text x="320" y="156">BMP280</text><text x="530" y="156">BH1750</text></g>
+<rect x="242" y="177" width="156" height="198" rx="11" fill="#102e3d"/>
+<path d="M255 187V363M385 187V363" stroke="url(#pins)" stroke-width="10"/>
+<rect x="270" y="183" width="100" height="36" fill="#184a50"/>
+<path d="M278 214V190H290V204H302V190H314V204H326V190H338V204H350V190H362V213" fill="none" stroke="#dcb574" stroke-width="3"/>
+<rect x="269" y="220" width="102" height="85" rx="4" fill="#d6dfe0"/><text x="320" y="270" font-size="25" font-weight="700">ESP32</text>
+<rect x="307" y="317" width="26" height="22" rx="3" fill="#081620"/><path d="M284 322h10m52 0h10m-72 10h10m52 0h10" stroke="#dcb574" stroke-width="5"/>
+<rect x="299" y="347" width="42" height="33" rx="4" fill="#a3b5be"/>
+<rect x="49" y="265" width="112" height="74" rx="6" fill="#215b86"/><rect x="56" y="272" width="98" height="58" rx="3" fill="#0d2336"/>
+<path d="M68 286h44m-44 13h65m-65 13h52" stroke="#8adbdc" stroke-width="5"/>
+<g fill="none" stroke="#096e67" stroke-width="7" stroke-linecap="round"><path d="M480 288q50-44 100 0M496 304q34-29 68 0M511 320q19-16 38 0"/></g><circle cx="530" cy="335" r="5" fill="#096e67"/>
+<g font-size="23"><text x="105" y="368">OLED</text><text x="530" y="368">Wi-Fi</text></g>
+<g transform="translate(110 532) rotate(90)"><path d="M-31-55H31V-14L20 62H-20L-31-14Z" fill="#153b49"/><rect x="-17" y="-46" width="34" height="19" fill="#abc4c5"/><path d="M-14-7L-8 54H8L14-7Z" fill="none" stroke="#d8af70" stroke-width="3"/></g>
+<g transform="translate(530 530)"><rect x="-51" y="-29" width="102" height="58" rx="5" fill="#225e85"/><rect x="-42" y="-22" width="12" height="44" fill="url(#pins)"/><path d="M14-18H57V18H14Z" fill="#182e3a"/><rect x="-21" y="-24" width="57" height="48" rx="3" fill="#b9c7cd"/><path d="M-13-16H22M-13 16H22" stroke="#83969e" stroke-width="3"/></g>
+<g font-size="23" font-weight="600"><text x="110" y="595">Soil probe</text><text x="530" y="595">microSD</text></g>
+</svg>
